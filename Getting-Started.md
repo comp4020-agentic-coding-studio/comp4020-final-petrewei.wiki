@@ -10,8 +10,8 @@
 
 ## Play with Others
 
-Everyone on a tab trades the same price in one room, whatever language they read. Open a second browser profile beside the first and you will see each trade arrive within a second. Seven of the comic's characters trade beside you, and you can challenge another person in the room to a duel over a round.
+Everyone on a tab trades the same price in one room, whatever language they read. Open a second browser profile beside the first and you will see each trade arrive within a second. Seven of the comic's characters trade beside you, and you can challenge another person in the room to a duel over a round, and ask for a rematch at the bell.
 
 ## Languages
 
-The game is in English, Japanese and Chinese, each at its own address: `/`, `/ja/` and `/zh/`. People reading any language share the same rooms.
+The game is in English, Japanese and Chinese. Choose in **Settings**; it starts as your browser's language, and English for any the game lacks. `/ja/` and `/zh/` always open in their own language, so a shared link means what it says, and the plain `/` follows your choice. People reading any language share the same rooms.

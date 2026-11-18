@@ -14,7 +14,7 @@ Real prices now, for all forty-two pairs, every few seconds, with no rounds. You
 
 ## Tutorial
 
-A private practice market for one: ten short lessons from your first trade to the gap that jumps a stop. Start here if you have never traded.
+A private practice market for one: ten short lessons from your first trade to the gap that jumps a stop. Start here if you have never traded. The lesson number is a list, so you can jump to any lesson, or back to one.
 
 ## A Round's Controls
 
